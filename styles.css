@@ -1,0 +1,21 @@
+:root {
+  --card-bg: rgba(15, 23, 42, 0.55);
+  --card-border: rgba(255, 255, 255, 0.08);
+}
+
+.glass {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+input::placeholder { color: rgb(148 163 184); }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(71 85 105) transparent; }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background-color: rgba(100,116,139,.6); border-radius: 9999px; }
+
+.btn {
+  @apply rounded-xl px-4 py-2 font-medium transition-colors;
+}
